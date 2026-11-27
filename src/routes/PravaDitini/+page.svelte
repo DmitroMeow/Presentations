@@ -8,7 +8,7 @@
 		const Reveal = (await import('reveal.js')).default;
 		const deck = new Reveal({
 			hash: true,
-			transition: 'zoom',
+			transition: 'convex',
 			controlsLayout: 'bottom-right',
 			progress: false
 		});
