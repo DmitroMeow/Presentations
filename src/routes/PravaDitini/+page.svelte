@@ -1,9 +1,10 @@
-<script lang="ts">
+<script module lang="ts">
 	import { onMount } from 'svelte';
 
 	// Explicitly point to node_modules to bypass package.json export conditions
 	import '$lib/assets/reveal.css';
 	import '$lib/assets/white.css';
+	import RevealNotes from 'reveal.js/plugin/notes';
 	onMount(async () => {
 		const Reveal = (await import('reveal.js')).default;
 		const deck = new Reveal({
@@ -12,7 +13,7 @@
 			controlsLayout: 'bottom-right',
 			progress: false
 		});
-		deck.initialize();
+		deck.initialize(RevealNotes);
 	});
 </script>
 
