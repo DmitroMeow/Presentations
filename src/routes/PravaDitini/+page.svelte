@@ -13,7 +13,9 @@
 			controlsLayout: 'bottom-right',
 			progress: false
 		});
-		deck.initialize(RevealNotes);
+		deck.initialize({
+			plugins: [RevealNotes]
+		});
 	});
 </script>
 
