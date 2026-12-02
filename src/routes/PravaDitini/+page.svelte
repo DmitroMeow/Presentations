@@ -1,4 +1,4 @@
-<script module lang="ts">
+<script lang="ts">
 	import { onMount } from 'svelte';
 
 	// Explicitly point to node_modules to bypass package.json export conditions
@@ -11,7 +11,9 @@
 			hash: true,
 			transition: 'convex',
 			controlsLayout: 'bottom-right',
-			progress: false
+			progress: false,
+			width: 1280,
+			height: 720
 		});
 		deck.initialize({
 			plugins: [RevealNotes]
