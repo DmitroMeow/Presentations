@@ -24,20 +24,15 @@
 
 <div class="reveal">
 	<div class="slides">
-		<section
-			data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-		>
+		<section data-background-image="/Media/PivdeniyBug/cute-bunny.gif">
 			<div class="main">
 				<h1>Південний Буг</h1>
 				<p>Найбільша річка України, басейн якої повністю розташований у межах нашої держави</p>
 				<p class="spoiler">* від Курочки Дмитра</p>
 			</div>
-			<aside class="notes">Привіт</aside>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide2.jpg">
 				<div class="main">
 					<h3>Загальна характеристика та походження назви</h3>
 					<ul>
@@ -59,10 +54,14 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Загальна характеристика та походження назви🔴 Довжина:🔴 806 км🔴 (3-тя за довжиною в
+					Україні після Дніпра та Дністра).🔴 Площа басейну:🔴 63 700 км².🔴 Витік:🔴 Болота на
+					Подільській височині біля с. Холодець (Хмельницька обл., висота 321 м).🔴 Гирло:🔴 Бузький
+					лиман Чорного моря (межа проходить по Варварівському мосту в Миколаєві).
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide22.jpg">
 				<div class="main">
 					<h3>Історичні Назви:</h3>
 					<ul>
@@ -91,10 +90,14 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Історичні назви:🔴 Гіпаніс🔴 — у давніх греків. Ак-Су («біла вода»)🔴 — у кримських татар
+					і турків.🔴 Бог🔴 — давньослов’янська назва🔴 («багата», або від слова «бгати» — згинати,
+					покручена).🔴 Сучасна назва з’явилася на початку XX ст.,🔴 коли геолог В. Ласкарєв на
+					карті розділив Західний і Південний Буг.
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide23.png">
 				<div class="main">
 					<h3>Основні притоки Південного Бугу</h3>
 					<ul>
@@ -117,12 +120,16 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Основні притоки Південного Бугу🔴 Праві притоки:🔴 Плоска,🔴 Вовк,🔴 Згар,🔴 Рів,🔴
+					Саврань,🔴 Кодима,🔴 Чичиклія.🔴 Ліві притоки:🔴 Бужок,🔴 Соб,🔴 Синиця,🔴 Синюха🔴
+					(найбільша притока, утворена злиттям Великої Висі та Гірського й Гнилого Тікичів),🔴
+					Мертвовод,🔴 Гнилий Яланець,🔴 Інгул.
+				</aside>
 			</section>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide3.jpg">
 				<div class="main">
 					<h3>Режим та живлення Річки</h3>
 					<ul>
@@ -143,10 +150,14 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Режим та живлення річки🔴 Тип живлення:🔴 Мішані,🔴 Переважає снігове (50–60% річного
+					стоку),🔴 решта — дощове та підземне🔴 (води кристалічних порід).🔴 Льодовий режим:🔴
+					Замерзає у грудні,🔴 скресає в березні.🔴 Льодостав нестійкий через часті зимові
+					відлиги.🔴 Середньорічний стік:🔴 108 м³/с.
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide32.jpg">
 				<div class="main">
 					<h3>Водний режим:</h3>
 					<ul>
@@ -165,12 +176,15 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Водний режим:🔴 Весна (березень – квітень):🔴 чітко виражена повінь через танення
+					снігів.🔴 Літо – осінь:🔴 низька межень,🔴 яка іноді переривається літніми дощовими
+					паводками.🔴 Зима:🔴 зимова межень.
+				</aside>
 			</section>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide4.jpg">
 				<div class="main">
 					<h3>Територія, рельєф та міста на берегах</h3>
 					<ul>
@@ -195,10 +209,14 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Територія, рельєф та міста на берегах🔴 Природні зони:🔴 Лісостеп і степ.🔴 Області (5):🔴
+					Хмельницька,🔴 Вінницька,🔴 Кіровоградська,🔴 Одеська,🔴 Миколаївська.🔴 Найбільші
+					міста:🔴 Хмельницький,🔴 Хмільник,🔴 Вінниця,🔴 Ладижин,🔴 Гайворон,🔴 Первомайськ,🔴
+					Южноукраїнськ,🔴 Вознесенськ,🔴 Нова Одеса,🔴 Миколаїв.🔴
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide42.gif">
 				<div class="main">
 					<h3>Рельєф та геологія:</h3>
 					<ul>
@@ -219,20 +237,23 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Рельєф та геологія:🔴 Верхів’я:🔴 Волино-Подільська височина🔴 (повільна течія, заболочена
+					долина).🔴 Середня течія:🔴 Придніпровська височина🔴 та вихід Українського кристалічного
+					щита🔴 (гранітні скелі, перекати, пороги).🔴 Пониззя:🔴 Причорноморська низовина🔴 (широка
+					долина, повільна течія).🔴
+				</aside>
 			</section>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide5.gif">
 				<div class="main">
 					<h3>Південний Буг</h3>
 					<p>Унікальні каньйони<span class="fragment">&nbsp;(з картинками)</span></p>
 				</div>
+				<aside class="notes">Унікальні каньйони Південного Бугу🔴 з картинками</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide52.jpg">
 				<div class="main">
 					<h3>Гранітно-степове Побужжя («Бузький Гард»):</h3>
 
@@ -242,10 +263,13 @@
 						><span class="fragment">. Висота скелястих берегів сягає 40–50 метрів.</span>
 					</p>
 				</div>
+				<aside class="notes">
+					Гранітно-степове Побужжя («Бузький Гард»):🔴 Ділянка на Миколаївщині,🔴 де річка прорізає
+					давні докембрійські граніти віком до 2 млрд років.🔴 Висота скелястих берегів сягає 40–50
+					метрів.🔴
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide53.jpg">
 				<div class="main">
 					<h3>Актовський та Арбузинський каньйони:</h3>
 
@@ -255,10 +279,16 @@
 						><span class="fragment">, що за ландшафтом нагадує каньйони Північної Америки.</span>
 					</p>
 				</div>
+				<aside class="notes">
+					Актовський та Арбузинський каньйони:🔴 Розташовані на притоці Мертвовод.🔴 Відомі як
+					«Долина Диявола» — єдиний у Європі комплекс скель та гранітних валунів,🔴 що за ландшафтом
+					нагадує каньйони Північної Америки.🔴
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide54.jpg">
+				<aside class="notes">А це Арбузинський каньйон🔴</aside>
+			</section>
+			<section data-background-image="/Media/PivdeniyBug/slide55.jpg">
 				<div class="main">
 					<h3>Мигійські пороги:</h3>
 
@@ -268,11 +298,13 @@
 						><span class="fragment">, де шум води чути за сотні метрів.</span>
 					</p>
 				</div>
+				<aside class="notes">
+					Мигійські пороги:🔴 Найвідоміша каскадна ділянка порогів🔴 (Інтеграл, Червоні ворота),🔴
+					де шум води чути за сотні метрів.
+				</aside>
 			</section>
 		</section>
-		<section
-			data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-		>
+		<section data-background-image="/Media/PivdeniyBug/slide7.gif">
 			<div class="main">
 				<h3>Господарське використання та значення</h3>
 				<ul>
@@ -302,11 +334,17 @@
 					</li>
 				</ul>
 			</div>
+			<aside class="notes">
+				Господарське використання та значення🔴 Водопостачання:🔴 Головне джерело питної й технічної
+				води для🔴 Вінниці,🔴 Хмельницького,🔴 Первомайська🔴 та інших міст.🔴 Енергетика:🔴 Каскад
+				малих і середніх ГЕС🔴 (Ладижинська, Олександрівська),🔴 Ташлицька ГАЕС;🔴 охолодження
+				реакторів Південноукраїнської АЕС.🔴 Сільське господарство:🔴 Зрошення полів у посушливих
+				південних районах🔴 та рибництво.🔴 День Південного Бугу:🔴 Щороку відзначається 22 травня🔴
+				з метою привернення уваги до збереження річки.🔴
+			</aside>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide8.jpg">
 				<div class="main">
 					<h3>Судноплавство на річці</h3>
 					<ul>
@@ -334,10 +372,17 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Судноплавство на річці🔴 Історія:🔴 У XVIII–XX ст. річкою активно перевозили зерно,🔴 ліс
+					і будівельні матеріали;🔴 у 1990-х роках судноплавство занепало🔴 через замулення та
+					відсутність шлюзів.🔴 Сучасний стан:🔴 Регулярне вантажне й пасажирське судноплавство
+					можливе лише в пониззі🔴 — від міста Вознесенськ до гирла (близько 150 км).🔴 Відродження
+					(з 2010-х років):🔴 Завдяки днопоглиблювальним роботам компанія «НІБУЛОН»🔴 відновила
+					перевезення зерна баржами та запустила пасажирські рейси суднами на підводних крилах🔴
+					(«Ракетами») до Миколаєва🔴 та Кінбурнської коси.🔴
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide82.jpg">
 				<div class="main">
 					<h3>Рафтинг та водний туризм</h3>
 					<ul>
@@ -345,9 +390,9 @@
 							Мекка рафтингу в Україні:<span class="fragment">&nbsp;Пороги біля села Мигія</span
 							><span class="fragment">&nbsp;(Миколаївська область)</span><span class="fragment"
 								>&nbsp; - найпопулярніше місце для сплавів на рафтах</span
-							><span class="fragment">&nbsp; через замулення та відсутність шлюзів.</span><span
-								class="fragment">, байдарках</span
-							><span class="fragment">&nbsp;і катамаранах у країні.</span>
+							><span class="fragment">, байдарках</span><span class="fragment"
+								>&nbsp;і катамаранах у країні.</span
+							>
 						</li>
 						<li class="fragment fade-up">
 							Сезонність:<span class="fragment">&nbsp;Сплави тривають з квітня по жовтень</span
@@ -366,12 +411,19 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Рафтинг та водний туризм🔴 Мекка рафтингу в Україні:🔴 Пороги біля села Мигія🔴
+					(Миколаївська область)🔴 — найпопулярніше місце для сплавів на рафтах,🔴 байдарках і
+					катамаранах у країні.🔴 Сезонність:🔴 Сплави тривають з квітня по жовтень,🔴 оскільки
+					завдяки гранітному руслу🔴 та підживленню з ГЕС🔴 рівень води дозволяє проходити пороги
+					навіть улітку.🔴 Спорт і відпочинок:🔴 Тут діє природна траса для водного слалому
+					світового рівня,🔴 відбуваються чемпіонати України,🔴 а скелі навколо порогів
+					використовують альпіністи та скелелази.🔴
+				</aside>
 			</section>
 		</section>
 		<section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide9.jpg">
 				<div class="main">
 					<h3>Екологічні проблеми річки</h3>
 					<ul>
@@ -386,10 +438,14 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Екологічні проблеми річки🔴 Надмірна зарегульованість стоку: На річці та її притоках
+					збудовано десятки водосховищ і тисячі ставків. Це сповільнило течію, погіршило
+					самоочищення води та спричинило замулення.🔴 Обміління та пересихання: Великий забір води
+					на зрошення, промисловість і спекотне літо призводять до критичного падіння рівня води.🔴
+				</aside>
 			</section>
-			<section
-				data-background-image="https://images.ctfassets.net/hrltx12pl8hq/2RwJp3f9UiCnfWBEunwxOQ/f11257994853124d7b1a6a935e678c13/0_hero.webp?fit=fill&w=600&h=400"
-			>
+			<section data-background-image="/Media/PivdeniyBug/slide92.jpg">
 				<div class="main">
 					<ul>
 						<li>
@@ -406,17 +462,30 @@
 						</li>
 					</ul>
 				</div>
+				<aside class="notes">
+					Забруднення: Потрапляння недостатньо очищених комунальних стоків, а також змив добрив і
+					пестицидів із розораних берегів.🔴 «Цвітіння» води (евтрофікація): У стоячій воді
+					водосховищ влітку масово розмножуються синьо-зелені водорості, що викликає дефіцит кисню
+					та замор риби.🔴 Зменшення популяції риб: Греблі перекрили шляхи нересту цінних прохідних
+					риб (осетрових, рибця, шемаї).🔴
+				</aside>
 			</section>
 		</section>
 		<section data-background-image="/Media/PivdeniyBug/theend.gif">
 			<h1 class="changetextcolor">УВАГА! Дякую за увагу!</h1>
 		</section>
 		<section data-background-image="/Media/PivdeniyBug/theend1.gif">
-			<p class="changetextcolor">
-				Це експерементальний формат який трішки важчий за павер поїнт, такшо накидайте лайків
-				будь-ласка, роблю через візшуал студіо код
-			</p>
-			<p class="spoiler">Текст презинтації згенеровано ШІ</p>
+			<div class="main">
+				<p>
+					Це експерементальний формат який трішки важчий за павер поїнт, такшо накидайте лайків
+					будь-ласка, роблю через візшуал студіо код
+				</p>
+				<p class="spoiler">Текст презинтації згенеровано ШІ</p>
+				<img src="/Media/PivdeniyBug/theend12.jpg" alt="Рома попросив добавить" />
+			</div>
+		</section>
+		<section data-background-image="/Media/PivdeniyBug/theend3.gif">
+			<h1 class="changetextcolor">Допобачення!</h1>
 		</section>
 	</div>
 </div>
@@ -433,13 +502,14 @@
 		background-color: #bbb;
 	}
 	.main {
-		background-color: #ffffff20;
+		background-color: #00000030;
+		backdrop-filter: blur(2px);
 		border-radius: 32px;
 		padding: 16px;
 		justify-items: center;
 	}
 	.main > * {
-		color: #ffffffcc;
+		color: #ffffff;
 		text-align: left;
 	}
 	.changetextcolor {
